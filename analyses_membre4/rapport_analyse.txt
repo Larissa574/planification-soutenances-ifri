@@ -1,0 +1,20 @@
+========================================
+ANALYSE DES RESULTATS - MEMBRE 4
+========================================
+
+Nombre total d'executions : 180
+Nombre de solutions valides : 180
+Nombre de solutions invalides : 0
+Nombre de solutions Pareto : 85
+
+--- CONTROLE DES RESULTATS ---
+Aucune incoherence detectee.
+
+--- ETUDE DE PARETO ---
+85 solution(s) non dominee(s) identifiee(s).
+
+--- FICHIERS GENERES ---
+C:\Users\Utilisateur\Downloads\planification-soutenances-ifri\analyses_membre4\resultats_valides.csv
+C:\Users\Utilisateur\Downloads\planification-soutenances-ifri\analyses_membre4\fronts_pareto.csv
+
+Analyse terminee.

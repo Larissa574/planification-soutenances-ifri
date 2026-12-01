@@ -1,0 +1,25 @@
+========================================
+RAPPORT DE CONTROLE DE CAMPAGNE
+MEMBRE 4
+========================================
+
+Nombre d'instances : 30
+Nombre de lignes CSV : 180
+Executions greedy detectees : 30
+Executions sa detectees : 150
+Solutions valides : 180
+Solutions invalides : 0
+
+--- ERREURS ---
+Aucune erreur de structure detectee.
+
+--- AVERTISSEMENTS ---
+Aucun avertissement.
+
+--- DOUBLONS ---
+Aucun doublon detecte.
+
+--- EXECUTIONS MANQUANTES ---
+Aucune execution manquante.
+
+CONTROLE DE CAMPAGNE TERMINE
