@@ -1,0 +1,21 @@
+Taille,Critère,Instances comparées,Recuit meilleur,Égalité,Recuit moins bon,Gain médian,Gain min,Gain max
+Petite,f1 jours de présence,10,10,0,0,+22 %,+5 %,+33 %
+Petite,f2 créneaux d'attente,10,9,1,0,+100 %,+0 %,+100 %
+Petite,f3 écart de charge,10,3,5,2,+0 %,-50 %,+60 %
+Petite,f4 ruptures encadrant,10,10,0,0,+74 %,+50 %,+100 %
+Petite,f5 duos de jury,10,10,0,0,+52 %,+42 %,+67 %
+Moyenne,f1 jours de présence,10,10,0,0,+22 %,+11 %,+31 %
+Moyenne,f2 créneaux d'attente,10,10,0,0,+100 %,+97 %,+100 %
+Moyenne,f3 écart de charge,10,3,4,3,+0 %,-20 %,+33 %
+Moyenne,f4 ruptures encadrant,10,10,0,0,+69 %,+56 %,+75 %
+Moyenne,f5 duos de jury,10,10,0,0,+63 %,+52 %,+74 %
+Grande,f1 jours de présence,10,10,0,0,+18 %,+12 %,+21 %
+Grande,f2 créneaux d'attente,10,10,0,0,+99 %,+97 %,+100 %
+Grande,f3 écart de charge,10,2,5,3,+0 %,-14 %,+17 %
+Grande,f4 ruptures encadrant,10,10,0,0,+57 %,+51 %,+60 %
+Grande,f5 duos de jury,10,10,0,0,+63 %,+58 %,+69 %
+Toutes,f1 jours de présence,30,30,0,0,+20 %,+5 %,+33 %
+Toutes,f2 créneaux d'attente,30,29,1,0,+100 %,+0 %,+100 %
+Toutes,f3 écart de charge,30,8,14,8,+0 %,-50 %,+60 %
+Toutes,f4 ruptures encadrant,30,30,0,0,+66 %,+50 %,+100 %
+Toutes,f5 duos de jury,30,30,0,0,+62 %,+42 %,+74 %
